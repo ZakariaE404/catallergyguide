@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://catallergyguide.com/sitemap.xml',
+    sitemap: 'https://www.catallergyguide.com/sitemap.xml',
   };
 }
