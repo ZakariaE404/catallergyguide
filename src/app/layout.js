@@ -13,7 +13,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata = {
-  metadataBase: new URL('https://catallergyguide.com'),
+  metadataBase: new URL('https://www.catallergyguide.com'),
   title: {
     default: "CatAllergyGuide — Love Cats. Breathe Easy. Live Better.",
     template: "%s | CatAllergyGuide",
