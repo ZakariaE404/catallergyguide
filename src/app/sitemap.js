@@ -1,7 +1,7 @@
 import { getAllPosts, getAllCategories } from '@/lib/mdx';
 
 export default async function sitemap() {
-  const baseUrl = 'https://catallergyguide.com';
+  const baseUrl = 'https://www.catallergyguide.com';
 
   // Base routes
   const staticRoutes = [
