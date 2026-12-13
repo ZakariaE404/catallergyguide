@@ -31,12 +31,13 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const siteUrl = 'https://catallergyguide.com';
+  const siteUrl = 'https://www.catallergyguide.com';
   const imageUrl = post.featuredImage ? `${siteUrl}${post.featuredImage}` : `${siteUrl}/images/hero-cat.jpg`;
 
   return {
     title: `${post.title} — CatAllergyGuide`,
     description: post.description,
+    alternates: { canonical: `/${post.category}/${post.slug}` },
     authors: [{ name: post.author || 'CatAllergyGuide Team' }],
     openGraph: {
       title: post.title,
@@ -95,25 +96,25 @@ export default async function BlogPostPage({ params }) {
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.description,
-    image: `https://catallergyguide.com${post.featuredImage || '/images/hero-cat.jpg'}`,
+    image: `https://www.catallergyguide.com${post.featuredImage || '/images/hero-cat.jpg'}`,
     datePublished: formattedDatePublished,
     dateModified: formattedDateModified,
     author: {
       '@type': 'Organization',
       name: post.author || 'CatAllergyGuide Team',
-      url: 'https://catallergyguide.com',
+      url: 'https://www.catallergyguide.com',
     },
     publisher: {
       '@type': 'Organization',
       name: 'CatAllergyGuide',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://catallergyguide.com/images/hero-cat.jpg',
+        url: 'https://www.catallergyguide.com/images/hero-cat.jpg',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://catallergyguide.com/${post.category}/${post.slug}`,
+      '@id': `https://www.catallergyguide.com/${post.category}/${post.slug}`,
     },
   };
 
