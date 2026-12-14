@@ -27,7 +27,7 @@ export async function generateMetadata({ params }) {
 
   if (!post) {
     return {
-      title: { absolute: post.title },
+      title: 'Post Not Found — CatAllergyGuide',
     };
   }
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }) {
   const imageUrl = post.featuredImage ? `${siteUrl}${post.featuredImage}` : `${siteUrl}/images/hero-cat.jpg`;
 
   return {
-    title: `${post.title} — CatAllergyGuide`,
+    title: { absolute: post.title },
     description: post.description,
     alternates: { canonical: `/${post.category}/${post.slug}` },
     authors: [{ name: post.author || 'CatAllergyGuide Team' }],
