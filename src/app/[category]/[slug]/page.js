@@ -27,7 +27,7 @@ export async function generateMetadata({ params }) {
 
   if (!post) {
     return {
-      title: 'Post Not Found — CatAllergyGuide',
+      title: { absolute: post.title },
     };
   }
 
