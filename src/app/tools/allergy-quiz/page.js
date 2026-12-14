@@ -10,8 +10,8 @@ import quizData from '@/data/allergy-quiz-data.json';
 validateQuizData(quizData);
 
 export const metadata = {
-  title: 'Cat Allergy Severity Quiz: Test Your Sensitivity Level — CatAllergyGuide',
-  description: 'Take our 7-question interactive cat allergy severity quiz to evaluate your symptom intensity, assess respiratory risk, and discover tailored breed and management steps.',
+    title: 'Am I Allergic to Cats? Free 7-Question Quiz',
+  description: 'Take this free 7-question quiz to gauge how sensitive you are to cats, spot respiratory red flags, and get breed and home tips. Not a diagnosis.',
   openGraph: {
     title: 'Cat Allergy Severity Quiz: Test Your Sensitivity Level | CatAllergyGuide',
     description: 'Assess your feline allergy severity tier, check for respiratory red flags, and get personalized breed and home recommendations.',
